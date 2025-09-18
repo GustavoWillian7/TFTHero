@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TFT Hero</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>TFT Hero</h1>
+      <p>Insira seu Riot ID para ver suas últimas 5 partidas.</p>
+      <div class="search-container">
+        <input type="text" id="riotIdInput" placeholder="SeuNome#BR1" />
+        <button id="searchButton">Buscar</button>
+      </div>
+      <div id="results">
+        <h2>Resultados:</h2>
+        <div id="loading" class="hidden">Carregando...</div>
+        <ul id="matchList"></ul>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
