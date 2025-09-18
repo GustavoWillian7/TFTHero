@@ -1,4 +1,4 @@
-# Analisador de TFT (Protótipo)
+# TFT Hero
 
 Este é um projeto de estudo para criar uma ferramenta de análise de partidas de Teamfight Tactics, utilizando a API oficial da Riot Games. O objetivo principal é permitir que jogadores consultem seu histórico recente e visualizem as composições utilizadas em cada partida.
 
